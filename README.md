@@ -135,7 +135,7 @@ npm start
 
 ## 👨‍💻 Author
 
-**Roni Dutta**
+**Anubhab Dutta**
 
 Computer Science Engineering Student
 
