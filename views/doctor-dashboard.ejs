@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Doctor Dashboard</title>
+
+<link
+rel="stylesheet"
+href="/css/style.css">
+
+</head>
+
+<body class="profile-page">
+
+<div class="profile-container">
+
+<div class="profile-top">
+
+<div class="avatar">
+
+👨‍⚕️
+
+</div>
+
+<div>
+
+<h2>
+
+Dr. <%= doctor.fullname %>
+
+</h2>
+
+<p>
+
+<%= doctor.specialization %>
+
+</p>
+
+</div>
+
+</div>
+
+<h1>
+
+Upcoming Appointments
+
+</h1>
+
+<% if(appointments.length==0){ %>
+
+<h2>No appointments yet.</h2>
+
+<% } %>
+
+<% appointments.forEach(function(item){ %>
+
+<div class="appointment-card">
+
+<h2>
+
+👤 <%= item.patientName %>
+
+</h2>
+
+<div class="appointment-info">
+
+<div>
+
+<strong>Age</strong>
+
+<p><%= item.patientAge %></p>
+
+</div>
+
+<div>
+
+<strong>Contact</strong>
+
+<p><%= item.patientContact %></p>
+
+</div>
+
+<div>
+
+<strong>Date</strong>
+
+<p><%= item.date %></p>
+
+</div>
+
+<div>
+
+<strong>Time</strong>
+
+<p><%= item.time %></p>
+
+</div>
+
+<div>
+
+<strong>Status</strong>
+
+<p><%= item.status %></p>
+
+</div>
+
+</div>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+
+</html>

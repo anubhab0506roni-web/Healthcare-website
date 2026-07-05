@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+```
+<div class="top-bar">
+    <a href="/" class="doctor-btn">Patient Portal</a>
+</div>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h1>Doctor Portal</h1>
+
+        <div class="forms">
+
+            <!-- Doctor Register -->
+
+            <div class="card">
+
+                <h2>Doctor Register</h2>
+
+                <form action="/doctor/register" method="POST">
+
+                    <input
+                        type="text"
+                        name="fullname"
+                        placeholder="Full Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="contact"
+                        placeholder="Contact Number"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="specialization"
+                        placeholder="Specialization"
+                        required
+                    >
+
+                    <input
+                        type="number"
+                        name="fees"
+                        placeholder="Consultation Fees"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="location"
+                        placeholder="Location"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Password"
+                        required
+                    >
+
+                    <button type="submit">
+                        Register
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Doctor Login -->
+
+            <div class="card">
+
+                <h2>Doctor Login</h2>
+
+                <form action="/doctor/login" method="POST">
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Password"
+                        required
+                    >
+
+                    <button type="submit">
+                        Login
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+</body>
+</html>
+
+</body>
+</html>

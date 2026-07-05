@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+
+
+<body>
+
+```
+<div class="top-bar">
+    <a href="/doctor-page" class="doctor-btn">Doctor Portal</a>
+</div>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h1>Healthcare Portal</h1>
+
+        <% if(error && error.length > 0){ %>
+            <p class="error"><%= error %></p>
+        <% } %>
+
+        <div class="forms">
+
+            <div class="card">
+                <h2>Patient Register</h2>
+
+                <form action="/patient/register" method="POST">
+
+                    <input type="text" name="fullname" placeholder="Full Name" required>
+
+                    <input type="email" name="email" placeholder="Email" required>
+
+                    <input
+                        type="number"
+                        name="age"
+                        placeholder="Age"
+                        required
+                    >
+
+                    <input type="text" name="contact" placeholder="Contact Number" required>
+
+                    <input type="password" name="password" placeholder="Password" required>
+
+                    <button type="submit">Register</button>
+
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Patient Login</h2>
+
+                <form action="/patient/login" method="POST">
+
+                    <input type="email" name="email" placeholder="Email" required>
+
+                    <input type="password" name="password" placeholder="Password" required>
+
+                    <button type="submit">Login</button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+
+
+</body>
+</html>

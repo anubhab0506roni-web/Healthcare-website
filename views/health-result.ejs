@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Health Report</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h1>AI Health Report</h1>
+
+        <div class="advice-box">
+            <%- advice %>
+        </div>
+
+        <br>
+
+        <a class="ask-again-btn" href="/patient/dashboard">
+            Ask Again
+        </a>
+
+    </div>
+
+</div>
+
+<div class="top-right">
+
+    <a
+        href="/patient/doctors/<%= specialization %>"
+        class="book-btn"
+    >
+        Book Appointment
+    </a>
+
+</div>
+
+</body>
+</html>

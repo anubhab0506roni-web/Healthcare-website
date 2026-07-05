@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>AI Health Assistant</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+```
+<div class="form-box">
+    <div class="top-buttons">
+
+        <a href="/patient/profile" class="profile-btn">
+            My Profile
+        </a>
+
+    </div>
+
+    <h1>AI Health Assistant</h1>
+
+    <form action="/patient/health-advice" method="POST">
+
+    <input
+        type="number"
+        name="age"
+        placeholder="Age"
+        required
+    >
+
+    <input
+        type="number"
+        name="weight"
+        placeholder="Weight"
+        required
+    >
+
+    <input
+        type="number"
+        name="bloodSugar"
+        placeholder="Blood Sugar"
+        required
+    >
+
+    <input
+        type="text"
+        name="bloodPressure"
+        placeholder="Blood Pressure"
+        required
+    >
+
+    <textarea
+        name="symptoms"
+        placeholder="Describe symptoms"
+        required
+    ></textarea>
+
+    <button type="submit">
+        Ask AI Assistant
+    </button>
+
+</form>
+</div>
+```
+
+</div>
+
+</body>
+</html>

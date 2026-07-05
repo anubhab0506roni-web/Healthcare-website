@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Health Advice</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+```
+<div class="form-box">
+
+    <h1>Your Health Report</h1>
+
+    <h3>Symptoms</h3>
+    <p><%= symptoms %></p>
+
+    <h3>Recommended Doctor</h3>
+    <p><%= doctor %></p>
+
+    <h3>Health Advice</h3>
+
+    <ul>
+
+        <% advice.forEach(function(item){ %>
+
+            <li><%= item %></li>
+
+        <% }) %>
+
+    </ul>
+
+</div>
+```
+
+</div>
+
+</body>
+</html>

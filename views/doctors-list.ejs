@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Available Doctors
+    </title>
+
+    <link
+    rel="stylesheet"
+    href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h1>
+            Available Doctors
+        </h1>
+
+        <% doctors.forEach(function(doctor){ %>
+
+            <div class="doctor-card">
+
+                <div class="doctor-info">
+
+                    <h2><%= doctor.fullname %></h2>
+
+                    <p><strong>Specialization:</strong> <%= doctor.specialization %></p>
+
+                    <p><strong>Location:</strong> <%= doctor.location %></p>
+
+                    <p><strong>Fees:</strong> ₹<%= doctor.fees %></p>
+
+                </div>
+
+                <div class="doctor-action">
+
+                    <a
+                        href="/patient/book/<%= doctor._id %>"
+                        class="book-btn"
+                    >
+                        Book Appointment
+                    </a>
+
+                </div>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</div>
+
+</body>
+</html>

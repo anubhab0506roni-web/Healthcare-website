@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>My Profile</title>
+
+<link rel="stylesheet"
+href="/css/style.css">
+
+</head>
+
+<body class="profile-page">
+
+<div class="profile-container">
+
+<div class="profile-top">
+
+<div class="avatar">
+
+👤
+
+</div>
+
+<div>
+
+<h2>
+
+<%= patient.fullname %>
+
+</h2>
+
+<p>
+
+<%= patient.email %>
+
+</p>
+
+</div>
+
+</div>
+
+<h1>
+
+My Appointments
+
+</h1>
+
+<% appointments.forEach(function(item){ %>
+
+<div class="appointment-card">
+
+<div class="card-header">
+
+    <h2>
+        👨‍⚕️ Dr. <%= item.doctorName %>
+    </h2>
+
+    <form
+        action="/patient/cancel/<%= item._id %>"
+        method="POST"
+        onsubmit="return confirm('Are you sure you want to cancel this appointment?')"
+    >
+
+        <button
+            class="cancel-btn"
+            type="submit"
+        >
+            Cancel Appointment
+        </button>
+
+    </form>
+
+</div>
+
+<div class="appointment-info">
+
+<div>
+
+<strong>Specialization</strong>
+
+<p><%= item.specialization %></p>
+
+</div>
+
+<div>
+
+<strong>Location</strong>
+
+<p><%= item.doctorLocation %></p>
+
+</div>
+
+<div>
+
+<strong>Fees</strong>
+
+<p>₹ <%= item.doctorFees %></p>
+
+</div>
+
+<div>
+
+<strong>Date</strong>
+
+<p><%= item.date %></p>
+
+</div>
+
+<div>
+
+<strong>Time</strong>
+
+<p><%= item.time %></p>
+
+</div>
+
+<div>
+
+<strong>Status</strong>
+
+<span class="status">
+
+<%= item.status %>
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+
+</html>
